@@ -1737,41 +1737,41 @@ html:has(#viewer[open]) {
   text-wrap: balance;
 }
 
-:is(#veremeenko,#butyleva,#tkachenko) .ab-album .wrap {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-album .wrap {
   container-type: inline-size;
 }
 
-:is(#veremeenko,#butyleva,#tkachenko) .ab-grid {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-grid {
   grid-template-columns: repeat(4,minmax(0,1fr));
   grid-auto-rows: calc((100cqw - 36px)/5.4);
 }
 
-:is(#veremeenko,#butyleva,#tkachenko) .ab-grid .shot {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-grid .shot {
   aspect-ratio: auto;
   min-height: 0;
 }
 
-:is(#veremeenko,#butyleva,#tkachenko) .tall {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov) .tall {
   grid-row: span 2;
 }
 
-:is(#veremeenko,#butyleva,#tkachenko) .panorama {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov) .panorama {
   grid-column: span 2;
 }
 
-:is(#veremeenko,#butyleva,#tkachenko) .ab-grid .enlarge {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-grid .enlarge {
   width: clamp(27px,3vw,36px);
   right: clamp(6px,1vw,14px);
   bottom: clamp(6px,1vw,14px);
 }
 
-:is(#veremeenko,#butyleva,#tkachenko) .ab-grid .enlarge svg {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-grid .enlarge svg {
   width: 59%;
   height: 59%;
 }
 
 @media (hover:hover) {
-  :is(#veremeenko,#butyleva,#tkachenko) .shot:not(:hover):not(:focus-visible) .enlarge {
+  :is(#veremeenko,#butyleva,#tkachenko,#germanov) .shot:not(:hover):not(:focus-visible) .enlarge {
     opacity: 0;
   }
 }
@@ -1783,7 +1783,7 @@ html:has(#viewer[open]) {
   #veremeenko .ab-intro h1 {
     font-size: 10.9vw;
   }
-  :is(#veremeenko,#butyleva,#tkachenko) .ab-grid {
+  :is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-grid {
     grid-template-columns: repeat(2,minmax(0,1fr));
     grid-auto-rows: calc((100cqw - 8px)/2.7);
   }
@@ -1936,5 +1936,75 @@ html:has(#viewer[open]) {
 @media (max-width:620px) {
   #photo.story-frame {
     width: min(100cqw,calc((100cqh - 65px)*.69));
+  }
+}
+
+/* Данил Германов */
+.ab-link[data-athlete="germanov"] .ab-tag {
+  left: 5%;
+  right: auto;
+}
+
+#germanov .ab-intro blockquote {
+  max-width: 32ch;
+  text-wrap: balance;
+}
+
+#germanov .ab-intro blockquote span {
+  display: block;
+}
+
+#germanov .ab-layout article p {
+  max-width: 65ch;
+}
+
+#germanov .ab-layout h2 {
+  text-wrap: balance;
+}
+
+#germanov .feature {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+#germanov .panorama img {
+  object-position: 50% 8%;
+}
+
+@media (min-width: 701px) {
+  #germanov .ab-intro {
+    min-height: clamp(460px, 44vw, 792px);
+  }
+
+  #germanov .ab-intro img,
+  #germanov .ab-intro::after {
+    width: calc(56% + clamp(0px, 50vw - 823px, 137px));
+  }
+
+  #dg-main {
+    object-position: 50% 66%;
+  }
+
+  #germanov .ab-intro::after {
+    background: linear-gradient(90deg, #101012, #101012b8 12%, transparent 34%);
+  }
+}
+
+@media (max-width: 700px) {
+  #germanov .ab-intro {
+    padding-top: 97vw;
+  }
+
+  #germanov .ab-intro img,
+  #germanov .ab-intro::after {
+    height: 106vw;
+  }
+
+  #dg-main {
+    object-position: 50% 78%;
+  }
+
+  #germanov .ab-intro::after {
+    background: linear-gradient(0deg, #101012, #101012dd 8%, transparent 22%);
   }
 }
