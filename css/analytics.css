@@ -1,0 +1,88 @@
+/* Bikenergy • выбор настроек аналитики */
+footer .end {
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+.stats-settings, #stats-choice a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.stats-settings { padding-block: 5px; }
+.stats-settings:hover { color: var(--gold); }
+#stats-choice[hidden] { display: none; }
+#stats-choice {
+  --edge: clamp(12px, 2vw, 28px);
+  position: fixed;
+  z-index: 12;
+  right: var(--edge);
+  bottom: max(var(--edge), env(safe-area-inset-bottom));
+  width: min(420px, calc(100% - 2 * var(--edge)));
+  max-height: calc(100vh - 2 * var(--edge));
+  max-height: calc(100dvh - 2 * var(--edge) - env(safe-area-inset-bottom));
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: #161618;
+  color: #fdfdfd;
+  text-align: left;
+  font: 0.94rem/1.45 "Segoe UI",Arial,sans-serif;
+  border: 1px solid #ffffff36;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 36px #0004;
+}
+.stats-line, .stats-choices {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+#stats-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 1.16rem;
+  letter-spacing: -.025em;
+  line-height: 1.25;
+}
+#stats-heading .stripes { font-size: .79rem; }
+#stats-heading:focus { outline: none; }
+.stats-dismiss {
+  flex: 0 0 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  margin: -8px -8px -8px 0;
+  color: #ddd;
+}
+.stats-dismiss:hover { color: var(--gold); }
+#stats-choice p { color: #e2e2e5; margin: 10px 0 0; }
+#stats-choice .stats-state { color: white; font-weight: 600; }
+#stats-choice details {
+  font-size: .89rem;
+  margin: 10px 0 14px;
+}
+#stats-choice summary { cursor: pointer; color: var(--gold); padding-block: 3px; }
+#stats-choice details p { margin: 6px 0 10px; }
+#stats-choice a { color: #ffc26c; }
+.stats-choices { flex-wrap: wrap; }
+.stats-choices button {
+  flex: 1 1 110px;
+  min-height: 44px;
+  padding: 9px 6px;
+  border-radius: 9px;
+  color: white;
+  border: 1px solid #99999f;
+  font-weight: 600;
+}
+.stats-choices button:hover:not(:disabled),
+.stats-choices button:focus-visible {
+  color: #141414;
+  background: var(--gold);
+  border-color: var(--gold);
+}
+.stats-choices button:disabled { opacity: .5; cursor: default; }
+@media (max-width: 520px) {
+  #stats-choice { padding: 16px; font-size: .9rem; left: var(--edge); margin: auto; }
+  .stats-settings { order: 3; flex-basis: 100%; text-align: left; }
+}
+@media print { #stats-choice, .stats-settings { display: none; } }
