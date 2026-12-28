@@ -475,6 +475,7 @@ h2 .stripes {
 .portrait img {
   position: absolute;
   width: 795%;
+  height: auto;
   left: -684%;
   top: -374%;
 }
@@ -1009,9 +1010,13 @@ html:has(#viewer[open]) {
     left: 0;
     right: 0;
     height: auto;
+    max-height: calc(100vh - var(--head));
+    max-height: calc(100dvh - var(--head));
+    overflow-y: auto;
+    overscroll-behavior: contain;
     background: #0d0e0f;
     box-shadow: 0 12px 26px #0005;
-    padding: 6px var(--gutter) 18px;
+    padding: 6px var(--gutter) max(18px,env(safe-area-inset-bottom));
   }
   nav.open {
     display: block;
@@ -1793,6 +1798,16 @@ html:has(#viewer[open]) {
 .ab-link[data-athlete="tkachenko"] .ab-tag {
   left: 5%;
   right: auto;
+}
+
+@container (max-width:235px) {
+  .ab-link[data-athlete="belokon"] .ab-tag {
+    top: 2%;
+    right: 3%;
+    padding: 1px 4px;
+    font-size: clamp(.68rem,6.5cqw,.81rem);
+    line-height: 1.25;
+  }
 }
 
 @container (max-width:200px) {

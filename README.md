@@ -14,7 +14,7 @@
 
 ## Наш сайт
 
-[BIKENERGY](https://alexx-armstrong.github.io/bikenergy/)
+[BIKENERGY](https://bikenergy.ru/)
 
 ## Социальные сети
 

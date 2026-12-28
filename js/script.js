@@ -28,21 +28,28 @@
     nav.classList.toggle('open', open);
   }
 
-  menu.addEventListener('click', () => toggleMenu(!nav.classList.contains('open')));
+  const links = all('a', nav);
+  menu.addEventListener('click', event => {
+    const open = !nav.classList.contains('open');
+    toggleMenu(open);
+    if (open) {
+      nav.scrollTop = 0;
+      if (event.detail === 0) links[0].focus({ preventScroll: true });
+    }
+  });
   document.addEventListener('click', event => {
     if (!menu.contains(event.target)) toggleMenu(false);
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && nav.classList.contains('open')) {
       toggleMenu(false);
-      menu.focus();
+      menu.focus({ preventScroll: true });
     }
   });
   find('#head').addEventListener('focusout', event => {
     if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) toggleMenu(false);
   });
 
-  const links = all('a', nav);
   const sections = links.map(link => document.getElementById(link.hash.slice(1)));
   const rosterLink = links.find(link => link.hash === '#roster');
   const contactsLink = links.find(link => link.hash === '#contacts');
