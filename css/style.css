@@ -1742,41 +1742,41 @@ html:has(#viewer[open]) {
   text-wrap: balance;
 }
 
-:is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-album .wrap {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov,#ragushchenko,#toporkov,#trushinskiy) .ab-album .wrap {
   container-type: inline-size;
 }
 
-:is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-grid {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov,#ragushchenko,#toporkov,#trushinskiy) .ab-grid {
   grid-template-columns: repeat(4,minmax(0,1fr));
   grid-auto-rows: calc((100cqw - 36px)/5.4);
 }
 
-:is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-grid .shot {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov,#ragushchenko,#toporkov,#trushinskiy) .ab-grid .shot {
   aspect-ratio: auto;
   min-height: 0;
 }
 
-:is(#veremeenko,#butyleva,#tkachenko,#germanov) .tall {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov,#ragushchenko,#toporkov,#trushinskiy) .tall {
   grid-row: span 2;
 }
 
-:is(#veremeenko,#butyleva,#tkachenko,#germanov) .panorama {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov,#ragushchenko,#toporkov,#trushinskiy) .panorama {
   grid-column: span 2;
 }
 
-:is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-grid .enlarge {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov,#ragushchenko,#toporkov,#trushinskiy) .ab-grid .enlarge {
   width: clamp(27px,3vw,36px);
   right: clamp(6px,1vw,14px);
   bottom: clamp(6px,1vw,14px);
 }
 
-:is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-grid .enlarge svg {
+:is(#veremeenko,#butyleva,#tkachenko,#germanov,#ragushchenko,#toporkov,#trushinskiy) .ab-grid .enlarge svg {
   width: 59%;
   height: 59%;
 }
 
 @media (hover:hover) {
-  :is(#veremeenko,#butyleva,#tkachenko,#germanov) .shot:not(:hover):not(:focus-visible) .enlarge {
+  :is(#veremeenko,#butyleva,#tkachenko,#germanov,#ragushchenko,#toporkov,#trushinskiy) .shot:not(:hover):not(:focus-visible) .enlarge {
     opacity: 0;
   }
 }
@@ -1788,7 +1788,7 @@ html:has(#viewer[open]) {
   #veremeenko .ab-intro h1 {
     font-size: 10.9vw;
   }
-  :is(#veremeenko,#butyleva,#tkachenko,#germanov) .ab-grid {
+  :is(#veremeenko,#butyleva,#tkachenko,#germanov,#ragushchenko,#toporkov,#trushinskiy) .ab-grid {
     grid-template-columns: repeat(2,minmax(0,1fr));
     grid-auto-rows: calc((100cqw - 8px)/2.7);
   }
@@ -1801,7 +1801,7 @@ html:has(#viewer[open]) {
 }
 
 @container (max-width:235px) {
-  .ab-link[data-athlete="belokon"] .ab-tag {
+  .ab-link:is([data-athlete="belokon"],[data-athlete="toporkov"],[data-athlete="trushinskiy"]) .ab-tag {
     top: 2%;
     right: 3%;
     padding: 1px 4px;
@@ -1819,7 +1819,7 @@ html:has(#viewer[open]) {
   }
 }
 
-:is(#butyleva,#tkachenko) .feature {
+:is(#butyleva,#tkachenko,#ragushchenko,#toporkov) .feature {
   grid-column: span 2;
   grid-row: span 2;
 }
@@ -2021,5 +2021,71 @@ html:has(#viewer[open]) {
 
   #germanov .ab-intro::after {
     background: linear-gradient(0deg, #101012, #101012dd 8%, transparent 22%);
+  }
+}
+
+/* Алексей Рагушенко, Андрей Топорков и Тимофей Трушинский */
+:is(#ragushchenko,#toporkov,#trushinskiy) :is(.ab-intro blockquote,.ab-layout h2) {
+  text-wrap: balance;
+}
+
+#toporkov .bend img {
+  object-position: 20% 50%;
+}
+
+#ar-main {
+  object-position: 50% 77%;
+}
+
+#toporkov-main {
+  object-position: 36% 50%;
+}
+
+#tt-main {
+  object-position: 50% 54%;
+}
+
+@media (min-width:701px) {
+  :is(#ragushchenko,#trushinskiy) .ab-intro {
+    min-height: clamp(460px,44vw,792px);
+  }
+  :is(#ragushchenko,#trushinskiy) .ab-intro img,
+  :is(#ragushchenko,#trushinskiy) .ab-intro::after {
+    width: 54%;
+  }
+  :is(#ragushchenko,#trushinskiy) .ab-intro::after {
+    background: linear-gradient(90deg,#101012,#101012ae 11%,transparent 32%);
+  }
+  #toporkov .ab-intro img,#toporkov .ab-intro::after {
+    width: 68%;
+  }
+  #trushinskiy .ab-intro h1 {
+    font-size: clamp(2.3rem,5.1vw,5.3rem);
+  }
+}
+
+@media (max-width:700px) {
+  :is(#ragushchenko,#trushinskiy) .ab-intro {
+    padding-top: 101vw;
+  }
+  :is(#ragushchenko,#trushinskiy) .ab-intro img,
+  :is(#ragushchenko,#trushinskiy) .ab-intro::after {
+    height: 110vw;
+  }
+  :is(#ragushchenko,#trushinskiy) .ab-intro::after {
+    background: linear-gradient(0deg,#101012,#101012cb 8%,transparent 24%);
+  }
+  #toporkov .ab-intro {
+    padding-top: 60vw;
+  }
+  #trushinskiy .ab-intro h1 {
+    font-size: 10.6vw;
+  }
+}
+
+@media (max-width:480px) {
+  #toporkov .ab-back {
+    top: 5px;
+    padding-block: 3px;
   }
 }
