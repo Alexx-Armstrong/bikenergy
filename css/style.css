@@ -150,8 +150,9 @@ header {
 
 nav {
   height: 100%;
-  gap: clamp(24px,3vw,53px);
-  margin-right: clamp(20px,5.6vw,92px);
+  gap: clamp(18px,2.4vw,42px);
+  margin-right: clamp(12px,3vw,50px);
+  white-space: nowrap;
 }
 
 nav a {
@@ -955,7 +956,7 @@ html:has(#viewer[open]) {
   }
   nav {
     margin-right: 0;
-    gap: 23px;
+    gap: 1.9vw;
   }
   .hero-inner {
     min-height: 500px;

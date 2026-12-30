@@ -153,9 +153,12 @@
   <meta name="theme-color" content="#101011">
   <link rel="icon" type="image/jpeg" href="images/main/logo.jpg">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/calendar.css">
   <link rel="stylesheet" href="css/analytics.css">
   <script src="js/script.js" defer></script>
   <script src="js/analytics.js" defer></script>
+  <script src="js/races-2027.js" defer></script>
+  <script src="js/calendar.js" defer></script>
 </head>
 <body>
   <svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -207,6 +210,7 @@
         <a href="#home" aria-current="location">Главная</a>
         <a href="#team">О нас</a>
         <a href="#roster">Команда</a>
+        <a href="calendar.html">Календарь</a>
         <a href="#gallery">Галерея</a>
         <a href="#contacts">Контакты</a>
       </nav>
@@ -350,6 +354,13 @@
         </div>
       </div>
     </section>
+    <section class="upcoming" id="upcoming" aria-labelledby="upcoming-heading" hidden>
+      <div class="wrap">
+        <h2 id="upcoming-heading"><span class="stripes" aria-hidden="true"></span>Ближайшие старты</h2>
+        <div id="next-races"></div>
+        <a class="btn primary" href="calendar.html">Календарь 2027 <svg class="icon" aria-hidden="true"><use href="#next"/></svg></a>
+      </div>
+    </section>
     <section class="wrap gallery" id="gallery" aria-labelledby="gallery-name">
       <h2 id="gallery-name"><span class="stripes" aria-hidden="true"></span>Галерея</h2>
       <div class="grid">
@@ -368,6 +379,18 @@
         <button type="button" class="shot indoors" data-label="Команда Bikenergy. Справа — наш тренер Оксана Германова"><img loading="lazy" decoding="async" src="images/main/team.jpg" width="1280" height="1222" alt="Групповое фото спортсменов с тренером Оксаной Германовой"></button>
         <button type="button" class="shot wide" data-label="Кисловодск"><img loading="lazy" decoding="async" src="images/gallery/kislovodsk.webp" width="1280" height="960" alt="Команда с велосипедами у въездной стелы «Кисловодск»"></button>
         <button type="button" class="shot wide" data-label="Команда на велосипедах"><img loading="lazy" decoding="async" src="images/gallery/team-bikes.webp" width="1550" height="1163" alt="Велосипедисты Bikenergy на площадке перед деревьями"></button>
+      </div>
+    </section>
+    <section class="race-partner" aria-labelledby="partner-heading">
+      <div class="wrap">
+        <div>
+          <h2 id="partner-heading"><span class="stripes" aria-hidden="true"></span>Партнёры команды</h2>
+          <p>Белгородская Региональная Федерация велосипедного спорта</p>
+        </div>
+        <div class="actions">
+          <a class="btn partner-site" href="https://brfvs.ru/" target="_blank" rel="noopener noreferrer">Сайт БРФВС <span aria-hidden="true">↗</span></a>
+          <a class="btn partner-vk" href="https://vk.ru/club228204541" target="_blank" rel="noopener noreferrer" aria-label="БРФВС ВКонтакте"><svg aria-hidden="true"><use href="#vk"/></svg>ВКонтакте</a>
+        </div>
       </div>
     </section>
   </main>

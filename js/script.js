@@ -4,6 +4,7 @@
   const find = (selector, root = document) => root.querySelector(selector);
   const all = (selector, root = document) => Array.from(root.querySelectorAll(selector));
   const home = find('#home');
+  const calendar = find('#calendar');
   const nav = find('#navigation');
   const menu = find('#menu');
 
@@ -50,23 +51,24 @@
     if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) toggleMenu(false);
   });
 
-  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  const calendarLink = links.find(link => link.getAttribute('href') === 'calendar.html');
+  const sections = links.map(link => link === calendarLink ? find('#upcoming') : document.getElementById(link.hash.slice(1)));
   const rosterLink = links.find(link => link.hash === '#roster');
   const contactsLink = links.find(link => link.hash === '#contacts');
   let activeLink;
 
   function markActive() {
-    let current = rosterLink;
+    let current = calendar ? calendarLink : rosterLink;
     if (home) {
       current = links[0];
       sections.forEach((section, index) => {
-        if (section && section.getBoundingClientRect().top <= innerHeight * 0.35) current = links[index];
+        if (section && !section.hidden && section.getBoundingClientRect().top <= innerHeight * 0.35) current = links[index];
       });
     }
-    if (scrollY + innerHeight >= document.documentElement.scrollHeight - 4) current = contactsLink;
+    if (scrollY > 0 && scrollY + innerHeight >= document.documentElement.scrollHeight - 4) current = contactsLink;
     if (current === activeLink) return;
     for (const link of links) {
-      if (link === current) link.setAttribute('aria-current', 'location');
+      if (link === current) link.setAttribute('aria-current', calendar && link === calendarLink ? 'page' : 'location');
       else link.removeAttribute('aria-current');
     }
     activeLink = current;
@@ -126,6 +128,7 @@
 
   // Просмотр фотографий. У каждой галереи свой порядок и свой счётчик.
   const viewer = find('#viewer');
+  if (!viewer) return;
   const photo = find('#photo');
   const caption = find('#caption');
   const origin = find('#origin');
