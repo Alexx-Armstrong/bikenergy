@@ -2,7 +2,7 @@
 // Подтверждённое участие команды отмечаем полем team со значением true.
 const raceCalendar = {
   "year": 2027,
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "events": [
     {
       "id": "brfvs-cx",
@@ -13,8 +13,9 @@ const raceCalendar = {
       "discipline": "Велокросс",
       "series": "БРФВС",
       "level": "Официальные",
-      "description": "Кубок и первенство области",
+      "description": "Кубок и первенство области. Мальчики и девочки 7–8 и 9–10 лет, юноши и девушки 11–12, 13–14 и 15–16 лет, юниоры и юниорки 17–18 лет, мужчины и женщины.",
       "links": [
+        ["Календарь БРФВС", "https://brfvs.ru/calendar/"],
         ["Сайт федерации", "https://brfvs.ru/"],
         ["ВКонтакте", "https://vk.ru/club228204541"]
       ]
@@ -190,8 +191,9 @@ const raceCalendar = {
       "series": "БРФВС",
       "level": "Официальные",
       "warning": "Место согласовывается",
-      "description": "Чемпионат и первенство области",
+      "description": "Чемпионат и первенство области. Юноши и девушки 10, 11–12, 13–14 и 15–16 лет, юниоры и юниорки 17–18 лет, мужчины и женщины.",
       "links": [
+        ["Календарь БРФВС", "https://brfvs.ru/calendar/"],
         ["Сайт федерации", "https://brfvs.ru/"],
         ["ВКонтакте", "https://vk.ru/club228204541"]
       ]
@@ -221,8 +223,9 @@ const raceCalendar = {
       "series": "БРФВС",
       "level": "Официальные",
       "warning": "Место согласовывается",
-      "description": "Чемпионат и первенство области",
+      "description": "Чемпионат и первенство области. Юноши и девушки 10, 11–12, 13–14 и 15–16 лет, юниоры и юниорки 17–18 лет, мужчины и женщины.",
       "links": [
+        ["Календарь БРФВС", "https://brfvs.ru/calendar/"],
         ["Сайт федерации", "https://brfvs.ru/"],
         ["ВКонтакте", "https://vk.ru/club228204541"]
       ]
@@ -529,7 +532,8 @@ const raceCalendar = {
       "level": "Любительские",
       "description": "Индивидуальная гонка на время · 25 км.",
       "links": [
-        ["CyclingRace", "https://cyclingrace.ru/races/krylatskie-holmy2027"],
+        ["Регистрация на CyclingRace", "https://cyclingrace.ru/races/krylatskie-holmy2027#slots"],
+        ["Документы гонки", "https://cyclingrace.ru/races/krylatskie-holmy2027#docs"],
         ["FATRACING", "https://fatracing.ru/events/1262"],
         ["Правила CyclingRace", "https://cyclingrace.ru/races/rules/road"]
       ]
@@ -543,9 +547,10 @@ const raceCalendar = {
       "discipline": "Шоссе",
       "series": "CyclingRace",
       "level": "Любительские",
-      "description": "Гонка в центре Москвы.",
+      "description": "Гонка и велозаезд в центре Москвы. Для велозаезда можно выбрать 1, 2 или 3 круга по 16 км.",
       "links": [
-        ["CyclingRace", "https://cyclingrace.ru/races/sadovoe-kolco-22-maya"],
+        ["Регистрация на CyclingRace", "https://cyclingrace.ru/races/sadovoe-kolco-22-maya#slots"],
+        ["Документы гонки", "https://cyclingrace.ru/races/sadovoe-kolco-22-maya#docs"],
         ["FATRACING", "https://fatracing.ru/events/1261"],
         ["Правила CyclingRace", "https://cyclingrace.ru/races/rules/road"]
       ]
@@ -599,6 +604,21 @@ const raceCalendar = {
       "description": "Групповая гонка · 20 км",
       "links": [
         ["Анонс на СОТКЕ", "https://ru.sotka.one/pin/mayskiy-kriterium-2027-05-29"]
+      ]
+    },
+    {
+      "id": "granfondo-volokolamsk",
+      "start": "2027-05-30",
+      "title": "Gran Fondo · Волоколамск",
+      "place": "Волоколамск, Московская область",
+      "regions": ["Московская область"],
+      "discipline": "Шоссе",
+      "series": "Gran Fondo Russia",
+      "level": "Любительские",
+      "warning": "Предварительно",
+      "links": [
+        ["Календарь GranFondo", "https://t.me/granfondorussia/2042"],
+        ["FATRACING", "https://fatracing.ru/events/2116"]
       ]
     },
     {
@@ -748,8 +768,9 @@ const raceCalendar = {
       "discipline": "Шоссе",
       "series": "БРФВС",
       "level": "Официальные",
-      "description": "Чемпионат и первенство области",
+      "description": "Чемпионат и первенство области. Юноши и девушки 10, 11–12, 13–14 и 15–16 лет, юниоры и юниорки 17–18 лет, мужчины и женщины.",
       "links": [
+        ["Календарь БРФВС", "https://brfvs.ru/calendar/"],
         ["Сайт федерации", "https://brfvs.ru/"],
         ["ВКонтакте", "https://vk.ru/club228204541"]
       ]
@@ -861,15 +882,17 @@ const raceCalendar = {
     {
       "id": "brfvs-xcc",
       "start": "2027-06-19",
-      "title": "Кросс-кантри · короткий круг (XCC)",
+      "title": "Кросс-кантри",
       "place": "Белгород",
       "regions": ["Белгородская область"],
       "discipline": "МТБ",
       "series": "БРФВС",
       "level": "Официальные",
-      "description": "Первенство Белгорода",
+      "warning": "Формат и уровень соревнований требуют уточнения",
+      "description": "На афише БРФВС — первенство Белгорода на коротком круге (XCC), на сайте федерации — чемпионат и первенство области (XCO). В календаре на сайте указаны юноши и девушки 10, 11–12, 13–14 и 15–16 лет, юниоры и юниорки 17–19 лет.",
       "links": [
-        ["Сайт федерации", "https://brfvs.ru/"],
+        ["Календарь БРФВС", "https://brfvs.ru/calendar/"],
+        ["Афиша БРФВС", "https://vk.ru/wall-228204541_593"],
         ["ВКонтакте", "https://vk.ru/club228204541"]
       ]
     },
@@ -921,7 +944,9 @@ const raceCalendar = {
         ["Чемпионат России", "индивидуальная гонка на время, смешанная эстафета, групповая гонка", "Мужчины, Женщины"]
       ],
       "links": [
-        ["Календарь ФВСР", "https://fvsr.ru/highway/calendar?start=1798761600&end=1830297600"]
+        ["Календарь ФВСР", "https://fvsr.ru/highway/calendar?start=1798761600&end=1830297600"],
+        ["Анонс ФВСР", "https://t.me/fvsr_ru/26694"],
+        ["FATRACING", "https://fatracing.ru/events/2197"]
       ]
     },
     {
@@ -971,6 +996,21 @@ const raceCalendar = {
       ],
       "links": [
         ["Календарь ФВСР", "https://fvsr.ru/highway/calendar?start=1798761600&end=1830297600"]
+      ]
+    },
+    {
+      "id": "granfondo-borodino",
+      "start": "2027-06-27",
+      "title": "Gran Fondo · Бородино",
+      "place": "Бородино, Московская область",
+      "regions": ["Московская область"],
+      "discipline": "Шоссе",
+      "series": "Gran Fondo Russia",
+      "level": "Любительские",
+      "warning": "Предварительно",
+      "links": [
+        ["Календарь GranFondo", "https://t.me/granfondorussia/2042"],
+        ["FATRACING", "https://fatracing.ru/events/2118"]
       ]
     },
     {
@@ -1241,6 +1281,22 @@ const raceCalendar = {
       ]
     },
     {
+      "id": "granfondo-july",
+      "start": "2027-07-10",
+      "end": "2027-07-11",
+      "title": "Gran Fondo · июльский этап",
+      "place": "Место уточняется",
+      "regions": [],
+      "discipline": "Шоссе",
+      "series": "Gran Fondo Russia",
+      "level": "Любительские",
+      "warning": "Предварительно",
+      "links": [
+        ["Календарь GranFondo", "https://t.me/granfondorussia/2042"],
+        ["FATRACING", "https://fatracing.ru/events/2176"]
+      ]
+    },
+    {
       "id": "fvsr-043",
       "start": "2027-07-13",
       "end": "2027-07-19",
@@ -1266,9 +1322,11 @@ const raceCalendar = {
       "discipline": "Шоссе",
       "series": "БРФВС",
       "level": "Официальные",
-      "description": "Кубок и первенство области",
+      "warning": "Уровень соревнований требует уточнения",
+      "description": "На афише БРФВС — Кубок и первенство области, на сайте федерации — чемпионат и первенство Белгорода. В календаре на сайте указаны юноши и девушки 10, 11–12, 13–14 и 15–16 лет, юниоры и юниорки 17–18 лет, мужчины и женщины.",
       "links": [
-        ["Сайт федерации", "https://brfvs.ru/"],
+        ["Календарь БРФВС", "https://brfvs.ru/calendar/"],
+        ["Афиша БРФВС", "https://vk.ru/wall-228204541_593"],
         ["ВКонтакте", "https://vk.ru/club228204541"]
       ]
     },
@@ -1354,6 +1412,22 @@ const raceCalendar = {
       ]
     },
     {
+      "id": "granfondo-tula",
+      "start": "2027-07-24",
+      "end": "2027-07-25",
+      "title": "Gran Fondo · Тула",
+      "place": "Тула, Тульская область",
+      "regions": ["Тульская область"],
+      "discipline": "Шоссе",
+      "series": "Gran Fondo Russia",
+      "level": "Любительские",
+      "warning": "Предварительно",
+      "links": [
+        ["Календарь GranFondo", "https://t.me/granfondorussia/2042"],
+        ["FATRACING", "https://fatracing.ru/events/2177"]
+      ]
+    },
+    {
       "id": "fvsr-047",
       "start": "2027-07-26",
       "end": "2027-07-31",
@@ -1397,8 +1471,9 @@ const raceCalendar = {
       "discipline": "BMX",
       "series": "БРФВС",
       "level": "Официальные",
-      "description": "Чемпионат и первенство области",
+      "description": "Чемпионат и первенство области. Юноши и девушки 10, 11–12, 13–14 и 15–16 лет, юниоры и юниорки 17–19 лет.",
       "links": [
+        ["Календарь БРФВС", "https://brfvs.ru/calendar/"],
         ["Сайт федерации", "https://brfvs.ru/"],
         ["ВКонтакте", "https://vk.ru/club228204541"]
       ]
@@ -1491,9 +1566,11 @@ const raceCalendar = {
       "discipline": "Шоссе",
       "series": "KAVKAZ.RUN",
       "level": "Любительские",
-      "description": "Критериум · 30 км, 11 кругов.",
+      "description": "Для участников от 18 лет. Выдача стартовых пакетов с 14:00, старт в 17:00. Дистанция 30 км, 11 кругов по 2,7 км. В пункте 6.1.5 положения дата открытия регистрации указана позже даты гонки. Сроки уточняйте у организатора.",
       "links": [
-        ["Программа и регистрация", "https://events.run-rus.com/event/GeorgievskiyKriteriumKAVKAZRUN2027"]
+        ["Программа и регистрация", "https://events.run-rus.com/event/GeorgievskiyKriteriumKAVKAZRUN2027"],
+        ["Положение на 2027 год", "https://events.run-rus.com/file/c3c57220-d351-4fe1-9fed-8ac804eb4054/%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B8%CC%86%20%D0%9A%D1%80%D0%B8%D1%82%D0%B5%D1%80%D0%B8%D1%83%D0%BC%202026%20%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5.pdf/download"],
+        ["FATRACING", "https://fatracing.ru/events/2184"]
       ]
     },
     {
@@ -1659,6 +1736,21 @@ const raceCalendar = {
       ],
       "links": [
         ["Календарь ФВСР", "https://fvsr.ru/highway/calendar?start=1798761600&end=1830297600"]
+      ]
+    },
+    {
+      "id": "granfondo-serpukhov",
+      "start": "2027-08-22",
+      "title": "Gran Fondo · Серпухов",
+      "place": "Серпухов, Московская область",
+      "regions": ["Московская область"],
+      "discipline": "Шоссе",
+      "series": "Gran Fondo Russia",
+      "level": "Любительские",
+      "warning": "Предварительно",
+      "links": [
+        ["Календарь GranFondo", "https://t.me/granfondorussia/2042"],
+        ["FATRACING", "https://fatracing.ru/events/2178"]
       ]
     },
     {
@@ -1852,8 +1944,9 @@ const raceCalendar = {
       "discipline": "Шоссе",
       "series": "БРФВС",
       "level": "Официальные",
-      "description": "Чемпионат и первенство области",
+      "description": "Чемпионат и первенство области. Юноши и девушки 10, 11–12, 13–14 и 15–16 лет, юниоры и юниорки 17–18 лет, мужчины и женщины.",
       "links": [
+        ["Календарь БРФВС", "https://brfvs.ru/calendar/"],
         ["Сайт федерации", "https://brfvs.ru/"],
         ["ВКонтакте", "https://vk.ru/club228204541"]
       ]
@@ -1899,8 +1992,9 @@ const raceCalendar = {
       "discipline": "Шоссе",
       "series": "БРФВС",
       "level": "Официальные",
-      "description": "Чемпионат и первенство области",
+      "description": "Чемпионат и первенство области. Юноши и девушки 10, 11–12, 13–14 и 15–16 лет, юниоры и юниорки 17–18 лет, мужчины и женщины.",
       "links": [
+        ["Календарь БРФВС", "https://brfvs.ru/calendar/"],
         ["Сайт федерации", "https://brfvs.ru/"],
         ["ВКонтакте", "https://vk.ru/club228204541"]
       ]
@@ -2020,6 +2114,21 @@ const raceCalendar = {
       ]
     },
     {
+      "id": "granfondo-ruza",
+      "start": "2027-09-19",
+      "title": "Gran Fondo · Руза",
+      "place": "Руза, Московская область",
+      "regions": ["Московская область"],
+      "discipline": "Шоссе",
+      "series": "Gran Fondo Russia",
+      "level": "Любительские",
+      "warning": "Предварительно",
+      "links": [
+        ["Календарь GranFondo", "https://t.me/granfondorussia/2042"],
+        ["FATRACING", "https://fatracing.ru/events/2179"]
+      ]
+    },
+    {
       "id": "fat-2062",
       "start": "2027-09-24",
       "end": "2027-09-26",
@@ -2094,8 +2203,9 @@ const raceCalendar = {
       "discipline": "МТБ",
       "series": "БРФВС",
       "level": "Официальные",
-      "description": "Чемпионат и первенство области",
+      "description": "Чемпионат и первенство области. Юноши и девушки 10, 11–12, 13–14 и 15–16 лет, юниоры и юниорки 17–18 лет, мужчины и женщины.",
       "links": [
+        ["Календарь БРФВС", "https://brfvs.ru/calendar/"],
         ["Сайт федерации", "https://brfvs.ru/"],
         ["ВКонтакте", "https://vk.ru/club228204541"]
       ]
